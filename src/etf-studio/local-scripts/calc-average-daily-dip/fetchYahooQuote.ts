@@ -1,7 +1,7 @@
 export default fetchYahooQuote;
 export { Ticker, YahooQuote };
 
-type Ticker = "SPYM" | "SPMO" | "GARP" | "FMTM" | "XMMO" | "AVLV" | "AVUV";
+type Ticker = "SPYM" | "SPMO" | "GARP" | "FMTM" | "AVLV" | "AVUV";
 
 type FetchedYahooQuote = Promise<YahooQuote | null>;
 type FetchedYahooResponse = Promise<YahooChartResponse | null>;

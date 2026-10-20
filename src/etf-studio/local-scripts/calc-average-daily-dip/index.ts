@@ -21,7 +21,7 @@ type AverageDailyDipFinalResult = {
     daysFilledPct_1yr: string;
 };
 
-const TICKERS: Ticker[] = ["SPYM", "SPMO", "GARP", "FMTM", "XMMO", "AVLV", "AVUV"];
+const TICKERS: Ticker[] = ["SPYM", "SPMO", "GARP", "FMTM", "AVLV", "AVUV"];
 
 const ADD_MIN_DIP_PCT = 0.25;
 const ADD_LOOKBACK_DAY_COUNT_1YR = 250; // 1 trading year (250 days)
