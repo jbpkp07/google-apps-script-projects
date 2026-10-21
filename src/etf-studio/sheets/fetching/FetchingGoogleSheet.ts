@@ -1,6 +1,6 @@
-/// <reference path="./consts.ts" />
+/// <reference path="../../consts.ts" />
 /// <reference path="./Mappers.ts" />
-/// <reference path="../common/GoogleSheet.ts" />
+/// <reference path="../../../common/GoogleSheet.ts" />
 
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 class FetchingGoogleSheet extends GoogleSheet {

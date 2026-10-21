@@ -1,7 +1,7 @@
 /// <reference path="./consts.ts" />
 /// <reference path="../common/Utils.ts" />
-/// <reference path="./FetchingGoogleSheet.ts" />
-/// <reference path="./ScrapingGoogleSheet.ts" />
+/// <reference path="./sheets/fetching/FetchingGoogleSheet.ts" />
+/// <reference path="./sheets/scraping/ScrapingGoogleSheet.ts" />
 
 function fetchDaytimePrices(event?: TimeDrivenEvent): void {
     try {

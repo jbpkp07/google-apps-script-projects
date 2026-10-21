@@ -1,7 +1,7 @@
-/// <reference path="./consts.ts" />
+/// <reference path="../../consts.ts" />
 /// <reference path="./ApiType.ts" />
-/// <reference path="../common/Either.ts" />
-/// <reference path="../common/Utils.ts" />
+/// <reference path="../../../common/Either.ts" />
+/// <reference path="../../../common/Utils.ts" />
 
 type FindPricesDataParams = {
     pricesResponse: DaytimePricesResponse;

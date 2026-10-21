@@ -1,5 +1,5 @@
-/// <reference path="./consts.ts" />
-/// <reference path="../common/Type.ts" />
+/// <reference path="../../consts.ts" />
+/// <reference path="../../../common/Type.ts" />
 
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 abstract class ApiType {
