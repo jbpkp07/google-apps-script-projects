@@ -1,9 +1,12 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
 
+type TickerSymbol = `!${Ticker}`;
+type TickerSymbols = readonly TickerSymbol[];
+
 namespace StockAnalysis {
     export namespace RealTimePricesAPI {
         export type DaytimeData = {
-            name: string; // `!TICKER` format
+            name: TickerSymbol; // `!TICKER` format
             price?: number;
             chg?: number; // $ change
             change?: number; // % change
@@ -28,8 +31,8 @@ namespace StockAnalysis {
         };
 
         export type Data = {
-            s: string; // `!TICKER` format
-            n: string;
+            s: TickerSymbol; // `!TICKER` format
+            n: string; // Description, such as "Invesco S&P 500 Momentum ETF"
         } & ColumnData;
 
         export type Response = {
